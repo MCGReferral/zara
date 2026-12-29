@@ -155,7 +155,7 @@ fieldset{border:0;padding:0;margin:14px 0 0}legend{font-weight:600;font-size:15p
 
   const q = new URLSearchParams(location.search);
   const only = (q.get("card")||"").toLowerCase();
-  const REF = ((q.get("ref")||"").replace(/[^A-Za-z0-9 _-]/g,"").slice(0,40)) || "Lightforce Alchemy";
+  const REF = ((q.get("ref")||"").replace(/[^A-Za-z0-9 _-]/g,"").slice(0,40)) || "Zara Rezaei";
   const REF_LABEL = REF.charAt(0).toUpperCase()+REF.slice(1);
 
   const f = document.getElementById("f"), btn = document.getElementById("btn"), msg = document.getElementById("msg");
